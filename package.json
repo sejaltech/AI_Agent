@@ -1,0 +1,14 @@
+{
+  "name": "javascript-clg",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "@langchain/core": "^1.1.24",
+    "@langchain/ollama": "^1.2.2",
+    "@langchain/tavily": "^1.2.0",
+    "langchain": "^1.2.24"
+  }
+}
